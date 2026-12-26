@@ -12,17 +12,18 @@
 
     <body>
 
-
         <h1 id="title-name">eureka</h1>
 
-        <div class="main-body">
-
-            <input id="box" type="text" placeholder="Enter element">
+        <form id="ingreds-form" class="main-body">
             
-            <div class="result-body"></div>
-        </div>
+            <textarea id=box placeholder="Enter ingredients separating by commas"></textarea>
+            
+            <button type="submit" id="check">Scan</button>
+        </form>
 
-
+        <section class="main-body result-body">
+            <div id="result"></div>
+        </section>
 
         <script src="app.js"></script>
     </body>
